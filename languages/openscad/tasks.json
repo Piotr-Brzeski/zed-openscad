@@ -1,0 +1,16 @@
+[
+  {
+    "label": "OpenSCAD: Preview",
+    "command": "open -a OpenSCAD-2021.01.app --args \"$ZED_FILE\"",
+    "tags": ["openscad-preview"],
+    "reveal": "never",
+    "use_new_terminal": false
+  },
+  {
+    "label": "OpenSCAD: Export STL",
+    "command": "/Applications/OpenSCAD-2021.01.app/Contents/MacOS/OpenSCAD -o \"$(dirname \"$ZED_FILE\")/$ZED_STEM.stl\" \"$ZED_FILE\"",
+    "tags": ["openscad-export-stl"],
+    "reveal": "always",
+    "use_new_terminal": false
+  }
+]
